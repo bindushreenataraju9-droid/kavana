@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Kavana</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .profile-img {
+            width: 100%;
+            max-width: 350px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(56, 189, 248, 0.2);
+            border: 2px solid var(--surface-border);
+            transition: transform var(--transition-speed);
+        }
+        .profile-img:hover {
+            transform: scale(1.02);
+        }
+        .about-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .about-content p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+        @media (max-width: 768px) {
+            .about-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .profile-img {
+                margin: 0 auto;
+            }
+            .action-buttons {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo text-gradient">Kavana.</a>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certification.html">Certifications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-container animate-fade-in">
+            <div class="image-wrapper animate-fade-in">
+                <!-- Using the provided photo -->
+                <img src="WhatsApp Image 2026-05-09 at 10.45.11 AM.jpeg" alt="Kavana" class="profile-img">
+            </div>
+            <div class="about-content animate-fade-in">
+                <h2>About <span class="text-gradient">Me</span></h2>
+                <p>
+                    Hello! I'm Kavana, a dedicated and creative professional. I enjoy tackling complex problems and turning them into simple, beautiful, and intuitive designs. My goal is to continually grow and apply my skills to create impactful solutions.
+                </p>
+                <p>
+                    When I'm not working on projects, I enjoy learning about new technologies and refining my craft. I am always open to new opportunities and collaborations.
+                </p>
+                <div class="action-buttons" style="display: flex; gap: 1rem; margin-top: 2rem;">
+                    <!-- Direct download link for the resume -->
+                    <a href="kavana resume (1).docx" download class="btn btn-primary">Download Resume (.docx)</a>
+                    <a href="projects.html" class="btn btn-outline">See My Work</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kavana. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
